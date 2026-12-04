@@ -2,7 +2,7 @@
 slug: "international-ctf/cybergame-sk/lesser-less"
 event: "cybergame-sk"
 title: "Lesser Less"
-summary: "CyberGame.SK cybergame sk, forensics, reverse engineering writeup covering Lesser Less with analysis, solution steps, and final recovery notes."
+summary: "A Linux pager concealed a shell command behind hashes of tiny chunks, with the challenge answer hiding in the command's ignored comment."
 date: 2026-05-02
 tags:
   - ctf

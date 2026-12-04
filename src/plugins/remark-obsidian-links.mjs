@@ -45,10 +45,14 @@ function nodesFromText(value, fileSlug) {
     const extension = path.extname(target).toLowerCase();
 
     if (isEmbed || imageExtensions.has(extension)) {
+      // Obsidian ![[img.png|700]] sets a width, not alt text.
+      const width = /^\d+$/.test(label) && label !== target ? label : null;
       nodes.push({
         type: 'image',
         url: `/images/writeups/${fileSlug}/${encodePath(target)}`,
-        alt: label || path.basename(target)
+        // No caption given (or only a width): derive readable alt text from the file name.
+        alt: width || label === target ? path.basename(target, extension).replace(/[-_]+/g, ' ') : label,
+        ...(width && { data: { hProperties: { width } } })
       });
     } else {
       nodes.push({

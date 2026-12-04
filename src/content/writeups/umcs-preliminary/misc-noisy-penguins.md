@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/misc-noisy-penguins"
 event: "umcs-preliminary"
 title: "Noisy Penguins"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering Noisy Penguins with analysis, solution steps, and final recovery notes."
+summary: "An MP4 attachment inside a Matroska file carried the useful clues in its subtitles, beneath the Pingu-themed decoys."
 date: 2026-04-26
 tags:
   - ctf

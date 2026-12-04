@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/ggezaf"
 event: "ligactf-2026"
 title: "GGEZAF"
-summary: "LigaCTF 2026 ligactf2026, forensics, boot2root writeup covering GGEZAF with analysis, solution steps, and final recovery notes."
+summary: "Anonymous FTP exposed credentials on the challenge host, whose sudo rules also granted a low-privilege account access to protected files."
 date: 2026-05-31
 tags:
   - ctf

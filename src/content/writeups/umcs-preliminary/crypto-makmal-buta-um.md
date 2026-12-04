@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/crypto-makmal-buta-um"
 event: "umcs-preliminary"
 title: "Makmal Buta, UM"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Makmal Buta, UM with analysis, solution steps, and final recovery notes."
+summary: "The supplied log identifiers exposed enough MT19937 output to predict the sequence that the challenge reused as an XOR keystream."
 date: 2026-04-26
 tags:
   - ctf

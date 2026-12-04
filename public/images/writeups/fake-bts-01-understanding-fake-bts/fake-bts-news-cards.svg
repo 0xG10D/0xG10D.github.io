@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+  <title>Four Malaysian news reports on fake BTS cases in 2026</title>
+  <rect width="800" height="470" rx="12" fill="#0b0d10"/>
+  <text x="28" y="38" fill="#ff5d5d" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="2">IN THE NEWS · LINKS BELOW</text>
+  <g>
+    <rect x="24" y="56" width="368" height="190" rx="10" fill="#14171c" stroke="#30343b"/>
+    <rect x="24" y="56" width="6" height="190" rx="3" fill="#ff5d5d"/>
+    <text x="46" y="86" fill="#9aa0a8" font-family="ui-monospace, Menlo, monospace" font-size="12">THE STAR · 31 JAN 2026 · EN</text>
+    <text x="46" y="118" fill="#f5f5f5" font-size="17" font-weight="700">MCMC shuts down illegal</text>
+    <text x="46" y="142" fill="#f5f5f5" font-size="17" font-weight="700">transceiver station used to</text>
+    <text x="46" y="166" fill="#f5f5f5" font-size="17" font-weight="700">send scam messages</text>
+    <text x="46" y="222" fill="#ff9d94" font-family="ui-monospace, Menlo, monospace" font-size="12">Genting Highlands · 2 vehicles</text>
+  </g>
+  <g>
+    <rect x="408" y="56" width="368" height="190" rx="10" fill="#14171c" stroke="#30343b"/>
+    <rect x="408" y="56" width="6" height="190" rx="3" fill="#ff5d5d"/>
+    <text x="430" y="86" fill="#9aa0a8" font-family="ui-monospace, Menlo, monospace" font-size="12">SINAR HARIAN · 31 JAN 2026 · BM</text>
+    <text x="430" y="118" fill="#f5f5f5" font-size="17" font-weight="700">MCMC tumpaskan kegiatan</text>
+    <text x="430" y="142" fill="#f5f5f5" font-size="17" font-weight="700">pemancar stesen pangkalan</text>
+    <text x="430" y="166" fill="#f5f5f5" font-size="17" font-weight="700">palsu hantar SMS scam</text>
+    <text x="430" y="222" fill="#ff9d94" font-family="ui-monospace, Menlo, monospace" font-size="12">Genting Highlands · Act 588 s.239</text>
+  </g>
+  <g>
+    <rect x="24" y="262" width="368" height="190" rx="10" fill="#14171c" stroke="#30343b"/>
+    <rect x="24" y="262" width="6" height="190" rx="3" fill="#ffb020"/>
+    <text x="46" y="292" fill="#9aa0a8" font-family="ui-monospace, Menlo, monospace" font-size="12">BERITA RTM · 29 JUL 2026 · BM</text>
+    <text x="46" y="324" fill="#f5f5f5" font-size="17" font-weight="700">MCMC tumpas sindiket guna</text>
+    <text x="46" y="348" fill="#f5f5f5" font-size="17" font-weight="700">Fake BTS hantar SMS</text>
+    <text x="46" y="372" fill="#f5f5f5" font-size="17" font-weight="700">penipuan</text>
+    <text x="46" y="428" fill="#ffc766" font-family="ui-monospace, Menlo, monospace" font-size="12">Johor Bahru · 4 GSM modules seized</text>
+  </g>
+  <g>
+    <rect x="408" y="262" width="368" height="190" rx="10" fill="#14171c" stroke="#30343b"/>
+    <rect x="408" y="262" width="6" height="190" rx="3" fill="#ffb020"/>
+    <text x="430" y="292" fill="#9aa0a8" font-family="ui-monospace, Menlo, monospace" font-size="12">THE STAR · 30 JUL 2026 · EN</text>
+    <text x="430" y="324" fill="#f5f5f5" font-size="17" font-weight="700">QuickCheck: Are scammers</text>
+    <text x="430" y="348" fill="#f5f5f5" font-size="17" font-weight="700">using fake BTS to send</text>
+    <text x="430" y="372" fill="#f5f5f5" font-size="17" font-weight="700">fake SMS messages?</text>
+    <text x="430" y="428" fill="#ffc766" font-family="ui-monospace, Menlo, monospace" font-size="12">Johor Bahru · verdict: TRUE</text>
+  </g>
+</svg>

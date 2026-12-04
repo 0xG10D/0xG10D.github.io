@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/reverse-videolauncher"
 event: "umcs-preliminary"
 title: "VideoLauncher"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering VideoLauncher with analysis, solution steps, and final recovery notes."
+summary: "A fake video player bundled its encrypted Telegram configuration with the Fernet key needed to read it."
 date: 2026-04-26
 tags:
   - ctf

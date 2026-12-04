@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/fragnesia"
 event: "ligactf-2026"
 title: "Fragnesia"
-summary: "LigaCTF 2026 ligactf2026, web, forensics writeup covering Fragnesia with analysis, solution steps, and final recovery notes."
+summary: "The challenge guestbook allowed stored cross-site scripting, and the web service account could read files beyond its intended access."
 date: 2026-06-01
 tags:
   - ctf

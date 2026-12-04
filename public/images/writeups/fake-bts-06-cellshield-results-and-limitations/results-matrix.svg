@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="ui-monospace, Menlo, monospace" font-size="12">
+  <title>CellShield 2.0 highest score per case: live RF versus offline replay</title>
+  <rect width="800" height="420" rx="12" fill="#0b0d10"/>
+  <defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#14171c"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9aa0a8" stroke-width="2"/></pattern></defs>
+  <text x="28" y="38" fill="#a3ff12" letter-spacing="2">SCORE PER CASE · SOLID = LIVE RF · HATCHED = REPLAY, NO RF</text>
+  <!-- x: 260 = 0, 660 = 100 → 4 px/pt -->
+  <rect x="260" y="56" width="120" height="300" fill="#121a0b"/><rect x="380" y="56" width="160" height="300" fill="#1a170b"/><rect x="540" y="56" width="120" height="300" fill="#1a0e0e"/>
+  <g font-size="11" text-anchor="middle"><text x="320" y="374" fill="#a3ff12">LOW</text><text x="460" y="374" fill="#ffb020">MEDIUM</text><text x="600" y="374" fill="#ff5d5d">HIGH</text></g>
+  <g fill="#6b7078" font-size="10" text-anchor="middle"><text x="260" y="390">0</text><text x="380" y="390">30</text><text x="540" y="390">70</text><text x="660" y="390">100</text></g>
+  <g fill="#f5f5f5">
+    <text x="28" y="78">21 Nov real cells</text><rect x="260" y="66" width="80" height="16" fill="#a3ff12"/><text x="668" y="78" fill="#9aa0a8">max 20 · 0 alerts</text>
+    <text x="28" y="112">22 Nov lab cell</text><rect x="260" y="100" width="280" height="16" fill="#ff5d5d"/><text x="668" y="112" fill="#9aa0a8">70 · 4 alerts</text>
+    <text x="28" y="146">30 Nov lab cell</text><rect x="260" y="134" width="80" height="16" fill="#a3ff12"/><text x="668" y="146" fill="#ff5d5d">20 · MISSED</text>
+    <text x="28" y="180">30 Nov, new rule</text><rect x="260" y="168" width="280" height="16" fill="url(#h)" stroke="#ff5d5d"/><text x="668" y="180" fill="#9aa0a8">70 · 1 alert</text>
+    <text x="28" y="214">S1/S2/S5 copied PLMN</text><rect x="260" y="202" width="200" height="16" fill="url(#h)" stroke="#ffb020"/><text x="668" y="214" fill="#9aa0a8">50 (was 20)</text>
+    <text x="28" y="248">S3/S6 full clone</text><rect x="260" y="236" width="200" height="16" fill="url(#h)" stroke="#ffb020"/><text x="668" y="248" fill="#9aa0a8">50 (was 0)</text>
+    <text x="28" y="282">S4 clone + neighbours</text><rect x="260" y="270" width="80" height="16" fill="url(#h)" stroke="#a3ff12"/><text x="668" y="282" fill="#ff5d5d">20 · MISSED</text>
+    <text x="28" y="316">S7 foreign 525/01</text><rect x="260" y="304" width="400" height="16" fill="url(#h)" stroke="#ff5d5d"/><text x="668" y="316" fill="#9aa0a8">100</text>
+  </g>
+  <text x="28" y="410" fill="#6b7078" font-size="10">S-cases: synthetic payloads run against the production SQL body in PGlite, md5-matched</text>
+</svg>

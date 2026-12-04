@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-guess-the-pin"
 event: "umcs-preliminary"
 title: "Guess The Pin"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering Guess The Pin with analysis, solution steps, and final recovery notes."
+summary: "A university report portal exposed files through path traversal while a Flask debugger remained enabled."
 date: 2026-04-26
 tags:
   - ctf

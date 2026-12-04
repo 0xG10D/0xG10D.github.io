@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/chain-of-attack"
 event: "ligactf-2026"
 title: "Chain Of Attack"
-summary: "LigaCTF 2026 ligactf2026, web, forensics writeup covering Chain Of Attack with analysis, solution steps, and final recovery notes."
+summary: "I followed evidence from the challenge's mailboxes, RiteCMS and Webmin, where reused credentials crossed separate access boundaries."
 date: 2026-05-31
 tags:
   - ctf

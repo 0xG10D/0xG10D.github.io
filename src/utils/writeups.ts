@@ -18,6 +18,7 @@ const eventLabels: Record<string, string> = {
   tryhackme: 'TryHackMe',
   'umassctf-2026': 'UMassCTF 2026',
   'umcs-preliminary': 'UMCS Preliminary',
+  'fake-bts-research': 'Investigating Fake Base Stations',
   'wireless-labs': 'Wireless Network Labs'
 };
 

@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/forensics-the-winning-shot"
 event: "umcs-preliminary"
 title: "The Winning Shot"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering The Winning Shot with analysis, solution steps, and final recovery notes."
+summary: "The key for an encrypted JPEG trailer survived in a process core dump after the program cleared the plaintext."
 date: 2026-04-26
 tags:
   - ctf

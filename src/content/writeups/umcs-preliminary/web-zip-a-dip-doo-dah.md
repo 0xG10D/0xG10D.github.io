@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-zip-a-dip-doo-dah"
 event: "umcs-preliminary"
 title: "Zip A Dip Doo Dah"
-summary: "UMCS Preliminary umcs preliminary, web, reverse engineering writeup covering Zip A Dip Doo Dah with analysis, solution steps, and final recovery notes."
+summary: "Inconsistent filename checks let executable content through a ZIP upload scanner and into a directory where the web server could run it."
 date: 2026-04-26
 tags:
   - ctf

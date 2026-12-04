@@ -16,6 +16,7 @@ tags:
 category: "hack-the-box"
 difficulty: "medium"
 platform: "hackthebox"
+boxImage: "/images/writeups/hackthebox/wifinetictwo/cover.webp"
 draft: false
 ---
 ![WifineticTwo machine owned](/images/writeups/hackthebox/wifinetictwo/pasted-image-20261204180505.png)

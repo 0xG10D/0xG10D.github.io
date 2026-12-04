@@ -2,7 +2,7 @@
 slug: "international-ctf/cybergame-sk/intergalactic-keypad"
 event: "cybergame-sk"
 title: "Intergalactic Keypad"
-summary: "CyberGame.SK cybergame sk, forensics, reverse engineering writeup covering Intergalactic Keypad with analysis, solution steps, and final recovery notes."
+summary: "A Windows keypad app buried its deterministic passcode check under arithmetic noise, and that passcode also protected the challenge ZIP."
 date: 2026-05-18
 tags:
   - ctf

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">
+  <title>CellShield 2.0 detection pipeline and indicator weights</title>
+  <rect width="800" height="470" rx="12" fill="#0b0d10"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a3ff12"/></marker></defs>
+  <g fill="#14171c" stroke="#30343b"><rect x="20" y="24" width="168" height="90" rx="8"/><rect x="214" y="24" width="168" height="90" rx="8"/><rect x="408" y="24" width="190" height="90" rx="8"/><rect x="624" y="24" width="156" height="90" rx="8"/></g>
+  <g fill="#f5f5f5" font-weight="700" font-size="14"><text x="34" y="50">Phone</text><text x="228" y="50">Edge function</text><text x="422" y="50">Scoring (SQL)</text><text x="638" y="50">Output</text></g>
+  <g fill="#9aa0a8" font-size="12" font-family="ui-monospace, Menlo, monospace">
+    <text x="34" y="74">user taps scan</text><text x="34" y="92">allCellInfo +</text><text x="34" y="108">"my operator"</text>
+    <text x="228" y="74">auth</text><text x="228" y="92">shape checks</text><text x="228" y="108">replay binding</text>
+    <text x="422" y="74">score each row</text><text x="422" y="92">cap at 100</text><text x="422" y="108">band per scan</text>
+    <text x="638" y="74">detection_logs</text><text x="638" y="92">alert if High</text><text x="638" y="108">dashboard</text>
+  </g>
+  <g stroke="#a3ff12" stroke-width="1.5"><line x1="188" y1="69" x2="210" y2="69" marker-end="url(#a)"/><line x1="382" y1="69" x2="404" y2="69" marker-end="url(#a)"/><line x1="598" y1="69" x2="620" y2="69" marker-end="url(#a)"/></g>
+  <text x="20" y="152" fill="#a3ff12" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="2">INDICATORS · REVISION reserved-test-plmn-02</text>
+  <!-- weight bars: 1 point = 3px, start x=310 -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12">
+    <text x="20" y="184" fill="#f5f5f5">IDENTITY_INCOMPLETE</text><rect x="250" y="173" width="45" height="14" fill="#9aa0a8"/><text x="302" y="184" fill="#9aa0a8">+15  fields missing</text>
+    <text x="20" y="212" fill="#f5f5f5">NOT_IN_TRUSTED_REGISTRY</text><rect x="250" y="201" width="60" height="14" fill="#9aa0a8"/><text x="317" y="212" fill="#9aa0a8">+20  unknown to the registry</text>
+    <text x="20" y="240" fill="#f5f5f5">ISOLATED_STRONG_CELL</text><rect x="250" y="229" width="90" height="14" fill="#ffb020"/><text x="347" y="240" fill="#9aa0a8">+30  ≥ −55 dBm, no GSM neighbours</text>
+    <text x="20" y="268" fill="#f5f5f5">OPERATOR_NETWORK_MISMATCH</text><rect x="250" y="257" width="150" height="14" fill="#ff5d5d"/><text x="407" y="268" fill="#9aa0a8">+50  cell MCC ≠ subscriber MCC</text>
+    <text x="20" y="296" fill="#f5f5f5">RESERVED_TEST_PLMN</text><rect x="250" y="285" width="150" height="14" fill="#ff5d5d"/><text x="407" y="296" fill="#9aa0a8">+50  MCC 001 or 999</text>
+    <text x="20" y="324" fill="#f5f5f5">RF_FINGERPRINT_MISMATCH</text><rect x="250" y="313" width="150" height="14" fill="#ff5d5d"/><text x="407" y="324" fill="#9aa0a8">+50  known ID, new ARFCN/BSIC</text>
+  </g>
+  <!-- band scale -->
+  <rect x="20" y="360" width="225" height="22" fill="#1d2b12"/><rect x="245" y="360" width="300" height="22" fill="#2b2410"/><rect x="545" y="360" width="235" height="22" fill="#2b1414"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12"><text x="30" y="376" fill="#a3ff12">LOW  0–29</text><text x="255" y="376" fill="#ffb020">MEDIUM  30–69</text><text x="555" y="376" fill="#ff5d5d">HIGH  70–100</text></g>
+  <text x="20" y="416" fill="#f5f5f5" font-size="13">confirmed_rogue is always false. "confidence" is just 100 − score.</text>
+  <text x="20" y="446" fill="#6b7078" font-size="11" font-family="ui-monospace, Menlo, monospace">source: supabase/migrations/20261130090000_reserved_test_plmn_rule_v2.sql</text>
+</svg>

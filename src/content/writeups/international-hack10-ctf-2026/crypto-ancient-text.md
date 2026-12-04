@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/crypto-ancient-text"
 event: "international-hack10-ctf-2026"
 title: "Ancient Text"
-summary: "International HACK@10 CTF 2026 hack10, forensics, cryptography writeup covering Ancient Text with analysis, solution steps, and final recovery notes."
+summary: "Word spacing and clues from Frieren helped identify the simple substitution behind the two-line inscription."
 date: 2026-04-26
 tags:
   - ctf

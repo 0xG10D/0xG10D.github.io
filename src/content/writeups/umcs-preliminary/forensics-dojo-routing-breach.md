@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/forensics-dojo-routing-breach"
 event: "umcs-preliminary"
 title: "Dojo Routing Breach"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Dojo Routing Breach with analysis, solution steps, and final recovery notes."
+summary: "OSPF Router-LSAs carried a covert message in their router IDs and topology links amid otherwise distracting network traffic."
 date: 2026-04-26
 tags:
   - ctf

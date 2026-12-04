@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/binary-cyber-blindbox"
 event: "umcs-preliminary"
 title: "Cyber BlindBox"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Cyber BlindBox with analysis, solution steps, and final recovery notes."
+summary: "A freed blind box stayed on the software shelf, leaving its memory accessible through the review function."
 date: 2026-04-26
 tags:
   - ctf

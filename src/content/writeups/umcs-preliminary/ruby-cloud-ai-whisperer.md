@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/ruby-cloud-ai-whisperer"
 event: "umcs-preliminary"
 title: "Cloud AI Whisperer"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Cloud AI Whisperer with analysis, solution steps, and final recovery notes."
+summary: "An AWS Lambda inference job printed a Base64-encoded authentication token in its debug log, exposing a secret meant to stay internal."
 date: 2026-04-26
 tags:
   - ctf

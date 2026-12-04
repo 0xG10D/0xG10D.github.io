@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/find-the-c2-server"
 event: "ligactf-2026"
 title: "Find The C2 Server"
-summary: "LigaCTF 2026 ligactf2026, forensics, reverse engineering writeup covering Find The C2 Server with analysis, solution steps, and final recovery notes."
+summary: "I inspected the challenge APK without running it and distinguished its command-and-control reference from a decoy embedded in the app."
 date: 2026-05-31
 tags:
   - ctf

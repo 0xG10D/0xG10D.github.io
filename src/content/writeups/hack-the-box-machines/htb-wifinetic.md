@@ -16,6 +16,7 @@ tags:
 category: "hack-the-box"
 difficulty: "easy"
 platform: "hackthebox"
+boxImage: "/images/writeups/hackthebox/wifinetic/cover.webp"
 draft: false
 ---
 # Machine Information

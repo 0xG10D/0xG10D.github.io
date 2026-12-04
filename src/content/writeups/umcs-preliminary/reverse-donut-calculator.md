@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/reverse-donut-calculator"
 event: "umcs-preliminary"
 title: "Donut Calculator"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Donut Calculator with analysis, solution steps, and final recovery notes."
+summary: "Static examination of a fake calculator uncovered a Donut payload and evidence that the executable attempted process injection."
 date: 2026-04-26
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "international-ctf/umassctf2026/ninja-nerds"
 event: "umassctf-2026"
 title: "Ninja Nerds"
-summary: "UMassCTF 2026 umassctf2026, forensics writeup covering Ninja Nerds with analysis, solution steps, and final recovery notes."
+summary: "Automated steganography tools produced false leads before manual inspection found text in the lowest bit of the PNG's blue channel."
 date: 2026-04-13
 tags:
   - ctf

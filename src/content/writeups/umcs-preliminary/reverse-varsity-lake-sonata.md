@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/reverse-varsity-lake-sonata"
 event: "umcs-preliminary"
 title: "Varsity Lake Sonata"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Varsity Lake Sonata with analysis, solution steps, and final recovery notes."
+summary: "Unpacking a Linux binary exposed a rolling XOR input check and helped identify the embedded flag string as a decoy."
 date: 2026-04-26
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-i-do-the-veiled-vow"
 event: "umcs-preliminary"
 title: "I DO: The Veiled Vow"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering I DO: The Veiled Vow with analysis, solution steps, and final recovery notes."
+summary: "The wedding portal gave ordinary users access to an invitation archive protected only by legacy ZipCrypto encryption."
 date: 2026-04-26
 tags:
   - ctf

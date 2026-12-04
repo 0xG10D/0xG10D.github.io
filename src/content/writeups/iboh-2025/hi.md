@@ -2,7 +2,7 @@
 slug: "local-ctf/iboh25/hi"
 event: "iboh-2025"
 title: "Hi"
-summary: "IBOH25 iboh25, forensics, reverse engineering writeup covering Hi with analysis, solution steps, and final recovery notes."
+summary: "The file named o.exe turned out to be a Linux ELF binary with a hidden function that decoded bytes stored in the executable."
 date: 2026-05-18
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/binary-black-flash"
 event: "umcs-preliminary"
 title: "Black Flash"
-summary: "UMCS Preliminary umcs preliminary, reverse engineering, binary exploitation writeup covering Black Flash with analysis, solution steps, and final recovery notes."
+summary: "A format-string bug exposed the stack canary and address data that should have constrained a separate stack overflow."
 date: 2026-04-26
 tags:
   - ctf

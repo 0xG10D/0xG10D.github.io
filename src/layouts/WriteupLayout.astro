@@ -54,7 +54,15 @@ const sameCategory = allWriteups
 const others = allWriteups
   .filter((entry) => entry.id !== post.id && entry.data.category !== post.data.category)
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const related = [...sameCategory, ...others].slice(0, 3);
+// A multi-part series (posts sharing an explicit event) lists every other part, in order.
+const seriesEvent = post.data.event;
+const seriesParts = seriesEvent
+  ? allWriteups
+      .filter((entry) => entry.id !== post.id && entry.data.event === seriesEvent)
+      .sort((a, b) => a.id.localeCompare(b.id))
+  : [];
+const isSeries = seriesParts.length > 0 && post.data.category === 'research';
+const related = isSeries ? seriesParts : [...sameCategory, ...others].slice(0, 3);
 ---
 
 <BaseLayout title={post.data.title} description={post.data.summary}>
@@ -119,7 +127,7 @@ const related = [...sameCategory, ...others].slice(0, 3);
 
     {related.length > 0 && (
       <section class="writeup-related">
-        <h2>Related Writeups</h2>
+        <h2>{isSeries ? 'More in this series' : 'Related Writeups'}</h2>
 
         <div class="related-grid">
           {related.map((item) => (
@@ -331,6 +339,14 @@ const related = [...sameCategory, ...others].slice(0, 3);
   justify-self: center;
 }
 
+/* Wide screens: use the space beside the TOC instead of leaving gutters on both sides. */
+@media (min-width: 1440px) {
+  .writeup-content {
+    max-width: 68rem;
+    justify-self: start;
+  }
+}
+
   .writeup-aside-sticky {
     display: grid;
     gap: 1rem;
@@ -489,6 +505,11 @@ const related = [...sameCategory, ...others].slice(0, 3);
     background: var(--bg-code);
   }
 
+  /* Vector diagrams scale cleanly, so they span the full text column. */
+  .writeup-content :global(img[src$='.svg']) {
+    width: 100%;
+  }
+
   .writeup-content :global(figure) {
     margin: 1.75rem 0;
   }
@@ -549,7 +570,7 @@ const related = [...sameCategory, ...others].slice(0, 3);
 
   .related-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: clamp(1.25rem, 3vw, 2rem);
   }
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">
+  <title>LimeSDR Mini v2 versus HackRF One in this lab</title>
+  <rect width="800" height="400" rx="12" fill="#0b0d10"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <rect x="24" y="24" width="364" height="352" rx="10" fill="#14171c" stroke="#30343b"/>
+    <text x="44" y="58" fill="#a3ff12" font-size="12" letter-spacing="2">TRANSMITTER + RX BASELINE</text>
+    <text x="44" y="88" fill="#f5f5f5" font-size="22" font-family="Inter, ui-sans-serif, sans-serif" font-weight="700">LimeSDR Mini v2</text>
+    <text x="44" y="124" fill="#9aa0a8">range</text><text x="160" y="124" fill="#f5f5f5">10 MHz – 3.5 GHz</text>
+    <text x="44" y="148" fill="#9aa0a8">ADC</text><text x="160" y="148" fill="#f5f5f5">12-bit</text>
+    <text x="44" y="172" fill="#9aa0a8">duplex</text><text x="160" y="172" fill="#f5f5f5">full, 1 TX + 1 RX</text>
+    <text x="44" y="196" fill="#9aa0a8">bus</text><text x="160" y="196" fill="#f5f5f5">USB 3.0 (FT601)</text>
+    <line x1="44" y1="218" x2="368" y2="218" stroke="#30343b"/>
+    <text x="44" y="246" fill="#a3ff12">✓ 2 real GSM900 cells, 13/13 passes</text>
+    <text x="44" y="270" fill="#a3ff12">✓ ppm −2…+2 all locked</text>
+    <text x="44" y="294" fill="#a3ff12">✓ ran the 001/01 lab cell</text>
+    <text x="44" y="318" fill="#ffb020">! health never self-tested</text>
+    <text x="44" y="342" fill="#ffb020">  (LimeQuickTest drives TX)</text>
+    <rect x="412" y="24" width="364" height="352" rx="10" fill="#14171c" stroke="#30343b"/>
+    <text x="432" y="58" fill="#a3ff12" font-size="12" letter-spacing="2">INDEPENDENT RECEIVER</text>
+    <text x="432" y="88" fill="#f5f5f5" font-size="22" font-family="Inter, ui-sans-serif, sans-serif" font-weight="700">HackRF One</text>
+    <text x="432" y="124" fill="#9aa0a8">range</text><text x="548" y="124" fill="#f5f5f5">1 MHz – 6 GHz</text>
+    <text x="432" y="148" fill="#9aa0a8">ADC</text><text x="548" y="148" fill="#f5f5f5">8-bit</text>
+    <text x="432" y="172" fill="#9aa0a8">duplex</text><text x="548" y="172" fill="#f5f5f5">half</text>
+    <text x="432" y="196" fill="#9aa0a8">bus</text><text x="548" y="196" fill="#f5f5f5">USB 2.0</text>
+    <line x1="432" y1="218" x2="756" y2="218" stroke="#30343b"/>
+    <text x="432" y="246" fill="#ff5d5d">✗ 6 guarded runs: no cell</text>
+    <text x="432" y="270" fill="#a3ff12">✓ 1 debug run: lab cell decoded</text>
+    <text x="432" y="294" fill="#ff5d5d">✗ then MemoryError: std::bad_alloc</text>
+    <text x="432" y="318" fill="#ffb020">! cause: SysV shm (shmget)</text>
+    <text x="432" y="342" fill="#ffb020">  fix not tested yet</text>
+  </g>
+  <text x="400" y="394" text-anchor="middle" fill="#6b7078" font-size="10" font-family="ui-monospace, Menlo, monospace">range / ADC = datasheet values, not measured on these units</text>
+</svg>

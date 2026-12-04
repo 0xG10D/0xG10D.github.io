@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/reborne"
 event: "ligactf-2026"
 title: "Reborne"
-summary: "LigaCTF 2026 ligactf2026, web, forensics writeup covering Reborne with analysis, solution steps, and final recovery notes."
+summary: "Anonymous FTP led to decoys, while a separate steganography clue helped identify the real evidence on the challenge VM."
 date: 2026-05-31
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "international-ctf/cybergame-sk/shifted-payload"
 event: "cybergame-sk"
 title: "Shifted Payload"
-summary: "CyberGame.SK cybergame sk, reverse engineering, malware analysis writeup covering Shifted Payload with analysis, solution steps, and final recovery notes."
+summary: "Static analysis followed a disguised pager through several malware stages to recover its hidden command-and-control configuration."
 date: 2026-05-02
 tags:
   - ctf

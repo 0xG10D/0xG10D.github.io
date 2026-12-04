@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/crypto-the-hexed-protocol"
 event: "umcs-preliminary"
 title: "The Hexed Protocol"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering The Hexed Protocol with analysis, solution steps, and final recovery notes."
+summary: "A hex dump concealed a KeePass vault, and the password policy described in an HR memo sharply reduced its password search space."
 date: 2026-04-26
 tags:
   - ctf

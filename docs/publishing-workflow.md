@@ -7,7 +7,8 @@ Astro content folder when they are ready for 0xG10D blog.
 
 ### Obsidian syntax
 
-Keep native Obsidian syntax. The local remark plugin at
+Keep native Obsidian syntax in the private vault. Use standard Markdown links
+and image embeds with descriptive alt text for new published writeups. The local remark plugin at
 `src/plugins/remark-obsidian-links.mjs` converts wikilinks during the Astro build.
 
 Supported patterns:
@@ -29,20 +30,22 @@ that exist in the repository checkout, so an external vault path will break depl
 2. Rename the file to lowercase kebab-case, such as `forest-ad-enumeration.md`.
 3. Add frontmatter at the top of the file.
 4. Copy the file into `src/content/writeups/`.
-5. Copy images into `public/images/writeups/<writeup-slug>/`.
+5. Copy images into `public/images/writeups/<group>/<writeup-slug>/` and use the corresponding `/images/writeups/` paths.
 6. Run `npm run build`.
 7. Review the page locally before pushing.
 
-The writeup slug comes from the Markdown filename. For example:
+Set a canonical `slug` in frontmatter for new posts. Without it, the Astro
+collection ID supplies the route. For example:
 
 ```text
-src/content/writeups/forest-ad-enumeration.md
+src/content/writeups/dfir-labs/disk-image-analysis.md
+slug: "dfir/labs/disk-image-analysis"
 ```
 
 renders at:
 
 ```text
-/writeups/forest-ad-enumeration/
+/writeups/dfir/labs/disk-image-analysis/
 ```
 
 ## Frontmatter
@@ -113,19 +116,26 @@ Valid platforms:
 
 ## Images
 
-For a writeup named:
+For a published writeup at:
 
 ```text
-src/content/writeups/forest-ad-enumeration.md
+src/content/writeups/dfir-labs/disk-image-analysis.md
 ```
 
 put images here:
 
 ```text
-public/images/writeups/forest-ad-enumeration/
+public/images/writeups/dfir-labs/disk-image-analysis/
 ```
 
-Then embed them in Obsidian syntax:
+Embed them in published Markdown:
+
+```md
+![Acquisition summary with a verified image hash](/images/writeups/dfir-labs/disk-image-analysis/acquisition-summary.png)
+```
+
+Legacy posts can still use Obsidian syntax. The plugin resolves these embeds
+against the image folder named after the Markdown file:
 
 ```md
 ![[bloodhound-path.png]]
@@ -227,10 +237,8 @@ Use an event tag when useful, for example:
 
 Flag policy:
 
-- HTB flags must stay redacted as `[REDACTED_FLAG]`.
-- International CTF and Local CTF challenge flags may remain visible.
-- Do not guess or fabricate missing flags; restore them only from the original
-  source note or challenge material.
+- Redact flags as `[REDACTED_FLAG]` in every published writeup, including HTB
+  and CTF writeups. Keep original challenge evidence in the private vault.
 - Still redact non-flag secrets everywhere: real passwords, API keys, bot tokens,
   private keys, personal email, local personal paths, identity details, and
   unnecessary VPN/local attacker IPs.
@@ -272,9 +280,8 @@ rg -n "HTB\{[^}\r\n]+\}" src\content\writeups\htb-*.md
 rg -n -i "<personal-name>|<personal-handle>|LinkedIn|student\\.example|@student|C:\\Users\\<username>|PRIVATE KEY|BEGIN RSA|BEGIN OPENSSH|BEGIN EC|BEGIN DSA|SENSOR_API_KEY=rw_sk_|api_key\s*=|token\s*=|password\s*=" src public dist
 ```
 
-Review every match. CTF flags under `international-ctf/` and `local-ctf/` are
-allowed. Redact HTB flags, real credentials, local personal paths, identity
-details, private keys, tokens, and unsafe screenshots before publishing.
+Review every match. Redact flags, real credentials, local personal paths,
+identity details, private keys, tokens, and unsafe screenshots before publishing.
 
 ## Import TryHackMe Writeups
 
@@ -325,8 +332,7 @@ Use lowercase kebab-case tags such as:
 
 TryHackMe flag policy:
 
-- TryHackMe room flags and answers may remain visible in local writeups.
-- Do not redact normal TryHackMe flags unless they expose personal secrets.
+- Keep TryHackMe flags in the private vault and use `[REDACTED_FLAG]` on the site.
 - Still redact real passwords, API keys, private keys, personal email, local
   Windows paths, real tokens, real identity details, and unsafe screenshots.
 
@@ -444,8 +450,13 @@ npm run build
 npm run preview
 ```
 
-Fix every build error before pushing. A clean build means Astro checked the content
-schema, Markdown rendering, routes, and static output.
+Fix every build error before pushing. The build checks the content schema, card
+and certificate assets, and local links and inline images in rendered writeups.
+Run `npm run validate:writeup-output` to repeat the final check against the existing
+`dist/` output.
+
+The GitHub Pages workflow deploys on pushes to `master` and supports manual
+dispatch. Review the production preview locally before authorizing a release.
 
 ## Hack The Box Publication Status
 

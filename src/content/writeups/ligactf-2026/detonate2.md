@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/detonate2"
 event: "ligactf-2026"
 title: "Detonate2"
-summary: "LigaCTF 2026 ligactf2026, reverse engineering, malware analysis writeup covering Detonate2 with analysis, solution steps, and final recovery notes."
+summary: "The suspicious Windows-named executable was a Linux ELF, and the exact representation of a Windows-style path mattered to its MD5 result."
 date: 2026-05-31
 tags:
   - ctf

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">
+  <title>How a GSM phone finds and joins a cell, and where a fake BTS gets in</title>
+  <rect width="800" height="400" rx="12" fill="#0b0d10"/>
+  <text x="28" y="40" fill="#a3ff12" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="2">FROM POWER-ON TO IMSI, IN SIX STEPS</text>
+  <g font-family="ui-monospace, Menlo, monospace">
+    <g><rect x="28" y="62" width="236" height="88" rx="8" fill="#14171c" stroke="#30343b"/><text x="44" y="88" fill="#a3ff12" font-size="13">01 · FCCH</text><text x="44" y="112" fill="#f5f5f5" font-size="13">find a carrier, lock</text><text x="44" y="132" fill="#f5f5f5" font-size="13">frequency</text></g>
+    <g><rect x="282" y="62" width="236" height="88" rx="8" fill="#14171c" stroke="#30343b"/><text x="298" y="88" fill="#a3ff12" font-size="13">02 · SCH</text><text x="298" y="112" fill="#f5f5f5" font-size="13">frame timing + BSIC</text><text x="298" y="132" fill="#9aa0a8" font-size="12">lab: BSIC 63</text></g>
+    <g><rect x="536" y="62" width="236" height="88" rx="8" fill="#14171c" stroke="#30343b"/><text x="552" y="88" fill="#a3ff12" font-size="13">03 · BCCH</text><text x="552" y="112" fill="#f5f5f5" font-size="13">SI3: CI + LAI</text><text x="552" y="132" fill="#f5f5f5" font-size="13">SI2: neighbour list</text></g>
+    <g><rect x="28" y="176" width="236" height="88" rx="8" fill="#1c1a0e" stroke="#ffb020"/><text x="44" y="202" fill="#ffb020" font-size="13">04 · C1 / C2 ranking</text><text x="44" y="226" fill="#f5f5f5" font-size="13">strongest suitable</text><text x="44" y="246" fill="#f5f5f5" font-size="13">cell wins → camp</text></g>
+    <g><rect x="282" y="176" width="236" height="88" rx="8" fill="#1c1a0e" stroke="#ffb020"/><text x="298" y="202" fill="#ffb020" font-size="13">05 · new LAI?</text><text x="298" y="226" fill="#f5f5f5" font-size="13">location update</text><text x="298" y="246" fill="#f5f5f5" font-size="13">request</text></g>
+    <g><rect x="536" y="176" width="236" height="88" rx="8" fill="#1c1012" stroke="#ff5d5d"/><text x="552" y="202" fill="#ff5d5d" font-size="13">06 · Identity Request</text><text x="552" y="226" fill="#f5f5f5" font-size="13">phone sends IMSI</text><text x="552" y="246" fill="#f5f5f5" font-size="13">in the clear</text></g>
+  </g>
+  <g stroke="#30343b" stroke-width="2"><line x1="264" y1="106" x2="282" y2="106"/><line x1="518" y1="106" x2="536" y2="106"/><path d="M654,150 v12 H146 v14" fill="none"/><line x1="264" y1="220" x2="282" y2="220"/><line x1="518" y1="220" x2="536" y2="220"/></g>
+  <rect x="28" y="290" width="744" height="88" rx="8" fill="none" stroke="#30343b"/>
+  <text x="44" y="318" fill="#ffb020" font-size="14">Step 4 is why fake cells transmit loud.</text>
+  <text x="44" y="342" fill="#ffb020" font-size="14">Step 5 is why they pick a LAC your phone hasn't seen.</text>
+  <text x="44" y="366" fill="#ff5d5d" font-size="14">Step 6 is the payoff. An Android app never sees the messages in steps 3, 5 or 6.</text>
+</svg>

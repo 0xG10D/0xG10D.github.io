@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-nexuscrm"
 event: "umcs-preliminary"
 title: "NexusCRM"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering NexusCRM with analysis, solution steps, and final recovery notes."
+summary: "A CRM lab showed how unsafe PHP deserialization could undermine an application's authentication and runtime restrictions."
 date: 2026-04-26
 tags:
   - ctf

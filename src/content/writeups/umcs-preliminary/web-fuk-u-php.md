@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-fuk-u-php"
 event: "umcs-preliminary"
 title: "FUK U PHP"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering FUK U PHP with analysis, solution steps, and final recovery notes."
+summary: "The file host treated uploaded content as executable PHP, and its character-count filter failed to contain that behavior."
 date: 2026-04-26
 tags:
   - ctf

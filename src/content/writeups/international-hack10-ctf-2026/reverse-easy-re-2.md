@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/reverse-easy-re-2"
 event: "international-hack10-ctf-2026"
 title: "Easy RE 2"
-summary: "International HACK@10 CTF 2026 hack10, forensics, reverse engineering writeup covering Easy RE 2 with analysis, solution steps, and final recovery notes."
+summary: "A recognizable image header revealed what an Android challenge app had concealed inside a single-byte XOR-obfuscated asset."
 date: 2026-04-26
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/web-redistribute"
 event: "umcs-preliminary"
 title: "REDISTRIBUTE"
-summary: "UMCS Preliminary umcs preliminary, web, forensics writeup covering REDISTRIBUTE with analysis, solution steps, and final recovery notes."
+summary: "The challenge app accepted user-controlled curl configuration, leaving its internal Redis service exposed through the backend."
 date: 2026-04-26
 tags:
   - ctf

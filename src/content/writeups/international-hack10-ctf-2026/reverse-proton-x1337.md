@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/reverse-proton-x1337"
 event: "international-hack10-ctf-2026"
 title: "Proton X1337"
-summary: "International HACK@10 CTF 2026 hack10, forensics, reverse engineering writeup covering Proton X1337 with analysis, solution steps, and final recovery notes."
+summary: "The logic in a suspicious APK pointed to a command-and-control endpoint, while an embedded flag-like string served as a decoy."
 date: 2026-04-26
 tags:
   - ctf

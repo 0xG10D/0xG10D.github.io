@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/lockbox"
 event: "ligactf-2026"
 title: "Lockbox"
-summary: "LigaCTF 2026 ligactf2026, forensics, reverse engineering writeup covering Lockbox with analysis, solution steps, and final recovery notes."
+summary: "A hidden command-line argument exposed an emergency unlock path backed by a hardcoded key."
 date: 2026-05-31
 tags:
   - ctf

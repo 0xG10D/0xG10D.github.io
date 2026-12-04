@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/spray-and-pray"
 event: "ligactf-2026"
 title: "Spray And Pray I, II, III"
-summary: "LigaCTF 2026 ligactf2026, forensics, reverse engineering writeup covering Spray And Pray I, II, III with analysis, solution steps, and final recovery notes."
+summary: "I traced how weak SSH credentials and local privilege boundaries shaped access to the three challenge proofs."
 date: 2026-05-31
 tags:
   - ctf

@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/crypto-baby-crypto"
 event: "international-hack10-ctf-2026"
 title: "Baby Crypto"
-summary: "International HACK@10 CTF 2026 hack10, forensics, reverse engineering writeup covering Baby Crypto with analysis, solution steps, and final recovery notes."
+summary: "The challenge exposed SHA-512 digest fragments for two-byte plaintext blocks, leaving very little input to guess for each block."
 date: 2026-04-26
 tags:
   - ctf

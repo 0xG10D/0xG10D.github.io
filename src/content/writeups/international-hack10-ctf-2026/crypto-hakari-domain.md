@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/crypto-hakari-domain"
 event: "international-hack10-ctf-2026"
 title: "Hakari Domain"
-summary: "International HACK@10 CTF 2026 hack10, cryptography writeup covering Hakari Domain with analysis, solution steps, and final recovery notes."
+summary: "A guessing game relied on predictable randomness and exposed unpadded RSA samples of the same message across different moduli."
 date: 2026-04-26
 tags:
   - ctf

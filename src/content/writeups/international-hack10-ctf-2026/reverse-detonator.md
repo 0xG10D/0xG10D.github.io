@@ -2,7 +2,7 @@
 slug: "local-ctf/international-hack10-ctf-2026/reverse-detonator"
 event: "international-hack10-ctf-2026"
 title: "Detonator"
-summary: "International HACK@10 CTF 2026 hack10, forensics, reverse engineering writeup covering Detonator with analysis, solution steps, and final recovery notes."
+summary: "Following the executable's data flow exposed a hardcoded Windows path as the source of the MD5 digest, separate from the decoy string."
 date: 2026-04-26
 tags:
   - ctf

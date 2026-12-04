@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/binary-spinning-cat"
 event: "umcs-preliminary"
 title: "Spinning Cat"
-summary: "UMCS Preliminary umcs preliminary, reverse engineering, binary exploitation writeup covering Spinning Cat with analysis, solution steps, and final recovery notes."
+summary: "An unsafe format-string call exposed stack data and left a function pointer vulnerable to unintended writes."
 date: 2026-04-26
 tags:
   - ctf

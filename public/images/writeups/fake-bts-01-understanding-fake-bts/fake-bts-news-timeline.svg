@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" font-family="ui-monospace, Menlo, monospace" font-size="12">
+  <title>Fake BTS cases reported in Malaysia, September 2025 to July 2026</title>
+  <rect width="800" height="270" rx="12" fill="#0b0d10"/>
+  <text x="28" y="38" fill="#ff5d5d" letter-spacing="2">FAKE BTS IN MALAYSIA · AS REPORTED</text>
+  <!-- Sep 1 2025 at x=60, Aug 1 2026 at x=760; 334 days → 2.096 px/day -->
+  <line x1="60" y1="140" x2="760" y2="140" stroke="#30343b" stroke-width="2"/>
+  <g fill="#6b7078" text-anchor="middle"><text x="60" y="166">SEP 25</text><text x="185" y="166">NOV</text><text x="313" y="166">JAN 26</text><text x="436" y="166">MAR</text><text x="563" y="166">MAY</text><text x="687" y="166">JUL</text></g>
+  <!-- 6 Sep 2025 → 71 ; 19 Jan 2026 → 60+140*2.096=353 ; 10 Feb → 399 ; 24 Jul → 60+326*2.096=743 -->
+  <g fill="#ff5d5d"><circle cx="71" cy="140" r="8"/><circle cx="353" cy="140" r="8"/><circle cx="399" cy="140" r="8"/><circle cx="743" cy="140" r="8"/></g>
+  <text x="71" y="84" fill="#f5f5f5">6 Sep 2025 · Shah Alam</text><text x="71" y="102" fill="#9aa0a8">Op Pancing, MCMC + PDRM</text>
+  <path d="M71,108 V130" stroke="#30343b"/>
+  <text x="353" y="198" text-anchor="middle" fill="#f5f5f5">19 Jan · Genting</text><text x="353" y="216" text-anchor="middle" fill="#9aa0a8">2 vehicles</text>
+  <text x="399" y="84" text-anchor="middle" fill="#f5f5f5">Feb · Johor Bahru</text>
+  <path d="M399,92 V130" stroke="#30343b"/>
+  <text x="743" y="84" text-anchor="end" fill="#f5f5f5">24 Jul · Johor Bahru</text><text x="743" y="102" text-anchor="end" fill="#9aa0a8">4 GSM modules seized</text>
+  <path d="M743,108 V130" stroke="#30343b"/>
+  <text x="28" y="250" fill="#9aa0a8">MCMC: 5 special operations by mid-2026 (3 Genting, 2 Johor) · Berita RTM, 29 Jul 2026</text>
+</svg>

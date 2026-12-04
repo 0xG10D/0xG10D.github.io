@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="ui-monospace, Menlo, monospace" font-size="12">
+  <title>CellShield 2.0 RF work timeline, October to November 2026</title>
+  <rect width="800" height="420" rx="12" fill="#0b0d10"/>
+  <text x="28" y="38" fill="#a3ff12" letter-spacing="2">HOW WE GOT HERE · OCT–NOV 2026</text>
+  <line x1="120" y1="60" x2="120" y2="396" stroke="#30343b" stroke-width="2"/>
+  <g>
+    <circle cx="120" cy="74" r="6" fill="#9aa0a8"/><text x="28" y="78" fill="#9aa0a8">16 Oct</text><text x="140" y="78" fill="#f5f5f5">First lab cell config. ARFCN 871, RF locked.</text>
+    <circle cx="120" cy="114" r="6" fill="#9aa0a8"/><text x="28" y="118" fill="#9aa0a8">22 Oct</text><text x="140" y="118" fill="#f5f5f5">SDR audit: no RX evidence exists yet. Says so.</text>
+    <circle cx="120" cy="154" r="6" fill="#9aa0a8"/><text x="28" y="158" fill="#9aa0a8">29 Oct</text><text x="140" y="158" fill="#f5f5f5">False-positive audit. OPPO placeholders, dual SIM.</text>
+    <circle cx="120" cy="194" r="6" fill="#9aa0a8"/><text x="28" y="198" fill="#9aa0a8"> 2 Nov</text><text x="140" y="198" fill="#f5f5f5">Lab cell bootstraps on ARFCN 871, 001/01 (BSC logs only).</text>
+    <circle cx="120" cy="234" r="7" fill="#a3ff12"/><text x="28" y="238" fill="#a3ff12">21 Nov</text><text x="140" y="238" fill="#f5f5f5">LimeSDR RX baseline. 301 rows, all Low, 0 alerts.</text>
+    <circle cx="120" cy="274" r="7" fill="#a3ff12"/><text x="28" y="278" fill="#a3ff12">22 Nov</text><text x="140" y="278" fill="#f5f5f5">Lab cell vs app: High 70 on 4 of 4 scans.</text>
+    <circle cx="120" cy="314" r="7" fill="#ffb020"/><text x="28" y="318" fill="#ffb020">22 Nov</text><text x="140" y="318" fill="#f5f5f5">Spoof replay: copied-operator cells score Low. Two rules shipped.</text>
+    <circle cx="120" cy="354" r="7" fill="#ff5d5d"/><text x="28" y="358" fill="#ff5d5d">30 Nov</text><text x="140" y="358" fill="#f5f5f5">Same lab cell, Low 20. Missed. Phone said 00101 was home.</text>
+    <circle cx="120" cy="390" r="7" fill="#a3ff12"/><text x="28" y="394" fill="#a3ff12">30 Nov</text><text x="140" y="394" fill="#f5f5f5">RESERVED_TEST_PLMN shipped. Replay: High 70. Not re-tested on air.</text>
+  </g>
+</svg>

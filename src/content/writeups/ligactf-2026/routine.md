@@ -2,7 +2,7 @@
 slug: "local-ctf/ligactf2026/routine"
 event: "ligactf-2026"
 title: "Routine"
-summary: "LigaCTF 2026 ligactf2026, forensics, cryptography writeup covering Routine with analysis, solution steps, and final recovery notes."
+summary: "A lab VM exposed files through Grafana and ran a vulnerable Linux kernel, putting application data and host privileges at risk."
 date: 2026-05-31
 tags:
   - ctf

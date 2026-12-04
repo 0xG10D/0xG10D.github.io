@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">
+  <title>What a normal Android app can and cannot see about the cell it is on</title>
+  <rect width="800" height="330" rx="12" fill="#0b0d10"/>
+  <rect x="24" y="24" width="364" height="282" rx="10" fill="#14171c" stroke="#a3ff12"/>
+  <text x="44" y="56" fill="#a3ff12" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="2">getAllCellInfo() GIVES YOU</text>
+  <g fill="#f5f5f5" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="44" y="90">radio type · registered?</text>
+    <text x="44" y="116">MCC · MNC</text>
+    <text x="44" y="142">LAC/TAC · CI</text>
+    <text x="44" y="168">ARFCN · BSIC</text>
+    <text x="44" y="194">signal dBm</text>
+    <text x="44" y="220">timing advance (sometimes)</text>
+  </g>
+  <text x="44" y="258" fill="#ffb020" font-size="13">…when the modem and vendor fill them in.</text>
+  <text x="44" y="280" fill="#ffb020" font-size="13">Needs runtime ACCESS_FINE_LOCATION (API 29+).</text>
+  <rect x="412" y="24" width="364" height="282" rx="10" fill="#1c1012" stroke="#ff5d5d"/>
+  <text x="432" y="56" fill="#ff5d5d" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="2">NEVER GIVES YOU</text>
+  <g fill="#f5f5f5" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="432" y="90">cipher mode (A5/0 or not)</text>
+    <text x="432" y="116">Identity Request seen</text>
+    <text x="432" y="142">System Information messages</text>
+    <text x="432" y="168">authentication happened?</text>
+    <text x="432" y="194">raw radio / IQ</text>
+  </g>
+  <text x="432" y="258" fill="#ff9d94" font-size="13">The things that actually expose a 2G</text>
+  <text x="432" y="280" fill="#ff9d94" font-size="13">IMSI catcher are all on this side.</text>
+</svg>

@@ -2,7 +2,7 @@
 slug: "local-ctf/umcs-preliminary/forensics-packet-puzzle"
 event: "umcs-preliminary"
 title: "Packet Puzzle"
-summary: "UMCS Preliminary umcs preliminary, forensics, reverse engineering writeup covering Packet Puzzle with analysis, solution steps, and final recovery notes."
+summary: "The PNG in the packet capture only made sense once its TCP fragments were grouped by destination port and checked against the file format."
 date: 2026-04-26
 tags:
   - ctf
